@@ -283,6 +283,7 @@ html[lang="en"] .service-tag { font-family: var(--font); letter-spacing: 0; font
 .channel-label { font-size: 14px; color: var(--text-3); font-weight: 500; }
 .channel-value { font-size: 23px; font-weight: 700; overflow-wrap: anywhere; }
 .channel-address { font-size: 17px; font-weight: 600; line-height: 1.55; }
+.channel-note { font-size: 15px; font-weight: 500; color: var(--text-2, var(--text-3)); line-height: 1.5; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--navy-deep); color: var(--on-navy-muted); }

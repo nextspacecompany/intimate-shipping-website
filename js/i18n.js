@@ -12,7 +12,7 @@ window.I18N = {
     "meta.description": "บริษัท อินทิเมท ชิปปิ้ง จำกัด ผู้ให้บริการพิธีการศุลกากรและขนส่งระหว่างประเทศครบวงจร ทั้งทางเรือ ทางอากาศ และทางบก",
 
     "brand.name": "อินทิเมท ชิปปิ้ง",
-    "header.call": "โทร 089-992-3239",
+    "header.call": "โทร 02-329 1526",
 
     "nav.services": "บริการ",
     "nav.process": "ขั้นตอน",
@@ -86,7 +86,9 @@ window.I18N = {
 
     "contact.title": "ให้การขนส่งเป็นเรื่องง่าย คุยกับเราได้เลย",
     "contact.person": "ผู้ติดต่อ",
-    "contact.call": "โทรหาเรา",
+    "contact.call": "โทรศัพท์สำนักงาน",
+    "contact.ext": "ต่อ 119 (นำเข้า) · 213 (ส่งออก) · 114 (โลจิสติกส์)",
+    "contact.oversea": "ฝ่ายต่างประเทศ (Oversea)",
     "contact.email": "อีเมล",
     "contact.office": "สำนักงาน · ดูแผนที่",
 
@@ -98,7 +100,7 @@ window.I18N = {
     "meta.description": "Intimate Shipping Co., Ltd. provides end-to-end customs clearance and international freight forwarding by sea, air and land, based in Bangkok, Thailand.",
 
     "brand.name": "Intimate Shipping",
-    "header.call": "Call +66 89 992 3239",
+    "header.call": "Call +66 2 329 1526",
 
     "nav.services": "Services",
     "nav.process": "Process",
@@ -172,7 +174,9 @@ window.I18N = {
 
     "contact.title": "Shipping made simple. Talk to us.",
     "contact.person": "Contact",
-    "contact.call": "Call us",
+    "contact.call": "Office phone",
+    "contact.ext": "Ext. 119 (Import) · 213 (Export) · 114 (Logistics)",
+    "contact.oversea": "Overseas",
     "contact.email": "Email",
     "contact.office": "Office · View map",
 
