@@ -270,6 +270,11 @@ html[lang="en"] .service-tag { font-family: var(--font); letter-spacing: 0; font
 .person-name { font-size: 20px; font-weight: 700; margin: 4px 0 2px; }
 .muted { font-size: 15px; color: var(--on-navy-muted); }
 .muted-sm { font-size: 14px; color: var(--on-navy-muted); }
+.person-contacts { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.person-contacts li { display: flex; align-items: baseline; gap: 10px; }
+.person-contacts .muted-sm { min-width: 3.5em; }
+.person-contacts a { color: #fff; font-size: 17px; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+.person-contacts a:hover { color: var(--orange); }
 .channels { display: flex; flex-direction: column; gap: 12px; }
 .channel {
   display: grid; grid-template-columns: 56px minmax(0, 1fr) 24px; gap: 20px; align-items: center;
@@ -283,6 +288,7 @@ html[lang="en"] .service-tag { font-family: var(--font); letter-spacing: 0; font
 .channel-label { font-size: 14px; color: var(--text-3); font-weight: 500; }
 .channel-value { font-size: 23px; font-weight: 700; overflow-wrap: anywhere; }
 .channel-address { font-size: 17px; font-weight: 600; line-height: 1.55; }
+.channel-company { font-size: 19px; font-weight: 700; color: var(--navy); }
 .channel-note { font-size: 15px; font-weight: 500; color: var(--text-2, var(--text-3)); line-height: 1.5; }
 
 /* ---------- Footer ---------- */

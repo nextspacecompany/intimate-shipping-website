@@ -91,6 +91,9 @@ window.I18N = {
     "contact.oversea": "ฝ่ายต่างประเทศ (Oversea)",
     "contact.email": "อีเมล",
     "contact.office": "สำนักงาน · ดูแผนที่",
+    "contact.company": "บริษัท อินทิเมท ชิปปิ้ง จำกัด",
+    "contact.person.tel": "โทร",
+    "contact.person.email": "อีเมล",
 
     "footer.copy": "© 2026 บริษัท อินทิเมท ชิปปิ้ง จำกัด · Intimate Shipping Co., Ltd."
   },
@@ -179,6 +182,9 @@ window.I18N = {
     "contact.oversea": "Overseas",
     "contact.email": "Email",
     "contact.office": "Office · View map",
+    "contact.company": "Intimate Shipping Co., Ltd.",
+    "contact.person.tel": "Tel",
+    "contact.person.email": "Email",
 
     "footer.copy": "© 2026 Intimate Shipping Co., Ltd. All rights reserved."
   }
