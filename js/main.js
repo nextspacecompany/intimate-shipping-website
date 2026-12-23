@@ -9,11 +9,12 @@
    To add a logo: put the file in images/clients/ and add
    { name, logo } to the list. Tiles alternate between the
    two rows (1st → top, 2nd → bottom, 3rd → top, ...).
-   Leave logo empty ("") to show a placeholder tile.          */
+   Leave logo empty ("") to show a placeholder tile.
+   big: true gives a logo more room inside its tile.          */
 const CLIENTS = [
   { name: "CJ Group",                 logo: "images/clients/cj-group.png" },
-  { name: "Unicord PLC",              logo: "images/clients/unicord.png" },
-  { name: "T.C.S.",                   logo: "images/clients/tcs.png" },
+  { name: "Unicord PLC",              logo: "images/clients/unicord.png" , big: true },
+  { name: "T.C.S.",                   logo: "images/clients/tcs.png" , big: true },
   { name: "BST Refractory",           logo: "images/clients/bst.png" },
   { name: "PYK Panyakarnyont",        logo: "images/clients/pyk.png" },
   { name: "Taisin",                   logo: "images/clients/taisin.png" },
@@ -21,7 +22,7 @@ const CLIENTS = [
   { name: "Solimac Group",            logo: "images/clients/solimac-group.png" },
   { name: "Solimac Automation",       logo: "images/clients/solimac-automation.png" },
   { name: "Tool Box Zone",            logo: "images/clients/toolbox-zone.png" },
-  { name: "Yongwon Global",           logo: "images/clients/yongwon-global.png" },
+  { name: "Yongwon Global",           logo: "images/clients/yongwon-global.png" , big: true },
   { name: "N&N Project",              logo: "images/clients/nn-project.png" },
   { name: "45 Technology",            logo: "images/clients/45-technology.png" },
   { name: "CarcamStore",              logo: "images/clients/carcamstore.png" },
@@ -36,7 +37,6 @@ const CLIENTS = [
   { name: "", logo: "images/clients/client-sss.png" }
 ];
 
-const SLIDE_CODES = ["SEA FREIGHT", "AIR FREIGHT", "CUSTOMS CLEARANCE", "WAREHOUSING", "DOMESTIC TRANSPORT", "CROSS-BORDER & TRANSIT"];
 const SLIDE_INTERVAL = 6000; // ms
 const DEFAULT_LANG = "th";
 
@@ -56,7 +56,7 @@ const DEFAULT_LANG = "th";
   /* ---------- Clients ---------- */
   function tileHTML(c, i) {
     if (c.logo) {
-      return `<div class="logo-tile"><img src="${c.logo}" alt="${c.name}" loading="lazy"></div>`;
+      return `<div class="logo-tile${c.big ? " logo-tile-big" : ""}"><img src="${c.logo}" alt="${c.name}" loading="lazy"></div>`;
     }
     const n = String(i + 1).padStart(2, "0");
     return `<div class="logo-tile" aria-hidden="true"><span class="logo-placeholder">LOGO ${n}</span></div>`;
@@ -117,8 +117,13 @@ const DEFAULT_LANG = "th";
   function updateHeroText(animate) {
     const n = current + 1;
     const write = () => {
-      document.getElementById("hero-code").textContent = `0${n} / 0${slides.length} — ${SLIDE_CODES[current]}`;
       document.getElementById("hero-title").textContent = t(`hero.s${n}.title`);
+      // Optional sub-heading (only slides that have a hero.sN.sub key).
+      const sub = document.getElementById("hero-sub");
+      const subKey = `hero.s${n}.sub`;
+      sub.textContent = subKey in dict.th ? t(subKey) : "";
+      sub.hidden = !sub.textContent;
+      heroText.classList.toggle("has-sub", !sub.hidden);
       document.getElementById("hero-body").textContent = t(`hero.s${n}.body`);
     };
     if (!animate || reduceMotion) { write(); return; }

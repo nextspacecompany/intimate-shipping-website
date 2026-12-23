@@ -27,9 +27,10 @@ window.I18N = {
     "hero.next": "สไลด์ถัดไป",
 
     "hero.s1.label": "ขนส่งทางเรือ",
-    "hero.s1.title": "ขนส่งสินค้าระหว่างประเทศ ทางทะเล FCL/LCL",
-    "hero.s1.body": "บริการนำเข้า-ส่งออกทางเรือสู่ท่าเรือหลักทั่วโลก ดูแลตั้งแต่จองระวาง รับสินค้า จนถึงปลายทาง",
-    "hero.s1.alt": "เรือขนส่งตู้คอนเทนเนอร์ที่ท่าเรือยามพระอาทิตย์ตก",
+    "hero.s1.title": "ขนส่ง\u2060สินค้า\u200bระหว่าง\u2060ประเทศ",
+    "hero.s1.sub": "ทาง\u2060แอร์ ทาง\u2060ทะเล รถยนต์\u2060ภายใน\u2060ประเทศ\u00a0Express\nขนส่ง\u2060ข้าม\u2060พรมแดน และขนส่ง\u2060ผ่าน\u2060แดน",
+    "hero.s1.body": "บริการขนส่งสินค้าครบวงจรทั้งทาง\u2060อากาศ ทาง\u2060ทะเล และทาง\u2060บก ตั้งแต่ต้นทางจนถึงปลายทาง พร้อมดูแลพิธีการศุลกากรในทุกขั้นตอน",
+    "hero.s1.alt": "เครื่องบินขนส่งสินค้า เรือตู้คอนเทนเนอร์ และรถบรรทุกที่ด่านศุลกากร",
 
     "hero.s2.label": "ขนส่งทางอากาศ",
     "hero.s2.title": "ขนส่งสินค้าระหว่างประเทศ ทางแอร์",
@@ -134,9 +135,10 @@ window.I18N = {
     "hero.next": "Next slide",
 
     "hero.s1.label": "Sea Freight",
-    "hero.s1.title": "International freight by sea, FCL/LCL",
-    "hero.s1.body": "Import and export by sea to all major ports worldwide, handled from space booking and pickup through to final destination.",
-    "hero.s1.alt": "Container ship at port at sunset",
+    "hero.s1.title": "International Freight",
+    "hero.s1.sub": "Air, sea and domestic Express trucking\nCross-border and transit transport",
+    "hero.s1.body": "End-to-end freight by air, sea and land, from origin to destination, with customs clearance handled at every step.",
+    "hero.s1.alt": "Cargo aircraft, container ship and truck at a customs checkpoint",
 
     "hero.s2.label": "Air Freight",
     "hero.s2.title": "International freight by air",
