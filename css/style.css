@@ -171,19 +171,19 @@ html[lang="en"] .hero-text h1 { font-size: 52px; line-height: 1.1; }
   clip-path: polygon(0 0, 30% 0, 4% 100%, 0 100%);
 }
 
-.hero-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--navy-line); }
+.hero-tabs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); border-top: 1px solid var(--navy-line); }
 .hero-tab {
   position: relative; text-align: left;
-  display: flex; align-items: baseline; gap: 14px;
-  min-height: 76px; padding: 22px 28px 24px;
+  display: flex; align-items: baseline; gap: 10px;
+  min-height: 76px; padding: 20px 18px 22px; line-height: 1.35;
   background: transparent; color: #8FA3B8;
   border: 0; border-right: 1px solid var(--navy-line);
-  font-size: 16px; font-weight: 600; cursor: pointer;
+  font-size: 15px; font-weight: 600; cursor: pointer;
   transition: background .2s, color .2s;
 }
 .hero-tab:hover { background: rgba(255, 255, 255, .05); color: #fff; }
 .hero-tab.is-active { color: #fff; }
-.tab-num { font-family: var(--font-display); font-weight: 700; font-size: 22px; }
+.tab-num { font-family: var(--font-display); font-weight: 700; font-size: 20px; }
 .hero-tab::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 3px; background: var(--navy-line); }
 .tab-progress {
   position: absolute; left: 0; right: 0; top: -1px; height: 3px;
@@ -198,6 +198,9 @@ html[lang="en"] .hero-text h1 { font-size: 52px; line-height: 1.1; }
 .split-5-7 { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 40px; }
 .section-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; flex-wrap: wrap; margin-bottom: 44px; }
 .section-note { font-size: 17px; color: #4A5868; max-width: 26em; line-height: 1.7; }
+.section-note-wide { max-width: 34em; font-size: 16px; line-height: 1.8; }
+.services-tagline { margin-top: 16px; font-family: var(--font-display); font-size: 28px; font-weight: 700; line-height: 1.15; color: var(--navy); letter-spacing: .01em; }
+.services-slogan { margin-top: 8px; font-size: 17px; font-weight: 600; color: var(--orange-dark); }
 .band-grey { background: var(--grey-band); }
 .band-white { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .band-navy { background: var(--navy); color: #fff; }
@@ -237,6 +240,7 @@ html[lang="en"] .service-tag { font-family: var(--font); letter-spacing: 0; font
 .step-num { font-family: var(--font-display); font-size: 15px; letter-spacing: .14em; font-weight: 700; color: var(--text-3); }
 .step h3 { margin: 8px 0; font-size: 19px; color: var(--navy); font-weight: 700; }
 .step p { font-size: 15px; line-height: 1.65; color: #4A5868; }
+.step-part + .step-part { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--line-strong); }
 
 /* ---------- Clients marquee ---------- */
 .clients-head { padding-top: 88px; margin-bottom: 40px; }
@@ -258,6 +262,11 @@ html[lang="en"] .service-tag { font-family: var(--font); letter-spacing: 0; font
 
 /* ---------- Policy ---------- */
 .policy-box { background: #fff; border: 1px solid var(--line); }
+.policy-d2d { margin-top: 32px; padding-top: 28px; border-top: 1px solid var(--line); }
+.policy-d2d h3 { font-size: 21px; font-weight: 700; color: var(--navy); margin: 0 0 12px; }
+.policy-d2d p { font-size: 16px; line-height: 1.85; color: var(--text-2); }
+.policy-d2d p + p { margin-top: 12px; }
+.policy-d2d p:empty { display: none; }
 .policy-title { padding: 20px 28px; border-bottom: 1px solid var(--line); font-weight: 700; color: var(--navy); font-size: 17px; }
 .policy-list { list-style: none; margin: 0; padding: 0; }
 .policy-list li { display: grid; grid-template-columns: 56px minmax(0, 1fr); align-items: baseline; padding: 20px 28px; font-size: 17px; line-height: 1.6; }
@@ -299,6 +308,8 @@ html[lang="en"] .service-tag { font-family: var(--font); letter-spacing: 0; font
 @media (max-width: 1080px) {
   .main-nav { display: none; }
   .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 28px; }
+  .hero-tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .hero-tab { border-bottom: 1px solid var(--navy-line); }
 }
 @media (max-width: 900px) {
   :root { --gutter: 24px; }

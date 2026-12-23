@@ -36,7 +36,7 @@ const CLIENTS = [
   { name: "", logo: "images/clients/client-sss.png" }
 ];
 
-const SLIDE_CODES = ["SEA FREIGHT", "AIR FREIGHT", "CUSTOMS CLEARANCE", "LAND TRANSPORT"];
+const SLIDE_CODES = ["SEA FREIGHT", "AIR FREIGHT", "CUSTOMS CLEARANCE", "WAREHOUSING", "DOMESTIC TRANSPORT", "CROSS-BORDER & TRANSIT"];
 const SLIDE_INTERVAL = 6000; // ms
 const DEFAULT_LANG = "th";
 
@@ -47,7 +47,11 @@ const DEFAULT_LANG = "th";
   let current = 0;
   let timer = null;
 
-  const t = (key) => (dict[lang] && dict[lang][key]) || dict.th[key] || key;
+  // An empty string is a real value (e.g. a paragraph that only exists in one language).
+  const t = (key) => {
+    if (dict[lang] && key in dict[lang]) return dict[lang][key];
+    return key in dict.th ? dict.th[key] : key;
+  };
 
   /* ---------- Clients ---------- */
   function tileHTML(c, i) {
@@ -113,7 +117,7 @@ const DEFAULT_LANG = "th";
   function updateHeroText(animate) {
     const n = current + 1;
     const write = () => {
-      document.getElementById("hero-code").textContent = `0${n} / 04 — ${SLIDE_CODES[current]}`;
+      document.getElementById("hero-code").textContent = `0${n} / 0${slides.length} — ${SLIDE_CODES[current]}`;
       document.getElementById("hero-title").textContent = t(`hero.s${n}.title`);
       document.getElementById("hero-body").textContent = t(`hero.s${n}.body`);
     };
